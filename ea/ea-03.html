@@ -3,32 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>EA-03 — Fleet Operations & Vehicle Lifecycle | Hertz Car Rental Wiki</title>
-  <link rel="stylesheet" href="../../assets/css/wiki.css">
+  <title>EA-03 - Fleet Operations and Vehicle Lifecycle | Hertz Car Rental Wiki</title>
+  <link rel="stylesheet" href="../assets/css/wiki.css">
 </head>
 <body>
-<nav class="breadcrumb">
-  <a href="../../index.html">🏠 Home</a> ›
-  <a href="index.html">Enterprise Architecture</a> ›
-  <span>EA-03</span>
-</nav>
-<header class="process-header">
-  <div class="pid-badge">EA-03</div>
-  <h1>Fleet Operations & Vehicle Lifecycle</h1>
-  <p class="meta">OEM Order → Activation → Fleet Ops → Maintenance → Remarketing</p>
-</header>
-<section class="diagram-section">
-  <h2>Architecture Diagram</h2>
-  <div class="diagram-container">
-    <a href="../../assets/img/ea-03.png" data-lightbox="ea-03" data-title="EA-03 — Fleet Operations & Vehicle Lifecycle">
-      <img src="../../assets/img/ea-03.png" alt="Fleet Operations & Vehicle Lifecycle" class="process-diagram ea-diagram">
+<div class="wiki-layout">
+<aside class="wiki-sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <a href="../index.html" class="sidebar-brand">
+      <span class="brand-icon">&#x1F697;</span>
+      <span class="brand-text">Hertz Wiki</span>
     </a>
+    <button class="sidebar-toggle" id="sidebarToggle">&#8249;</button>
   </div>
-  <p class="diagram-hint">Click diagram to view full 4K resolution</p>
-</section>
-<footer class="wiki-footer">
-  <p>Hertz Car Rental Process Wiki · Enterprise Architecture · EA-03 · Hertz Global Holdings (NASDAQ: HTZ)</p>
-</footer>
-<script src="../../assets/js/wiki.js"></script>
+  <div class="sidebar-progress">
+    <div class="sp-bar"><div class="sp-fill" style="width:100%"></div></div>
+    <span class="sp-label">220/220 complete</span>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-domain">
+      <a href="../rental-operations/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F697;</span>
+        <span class="nav-label">Rental Operations</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../fleet-management/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F699;</span>
+        <span class="nav-label">Fleet Management</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../customer-service/index.html" class="nav-l1">
+        <span class="nav-icon">&#x2B50;</span>
+        <span class="nav-label">Customer Service and Loyalty</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../revenue-management/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F4B0;</span>
+        <span class="nav-label">Revenue Management and Pricing</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../damage-claims/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F527;</span>
+        <span class="nav-label">Damage, Claims and Risk</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../commercial-sales/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F91D;</span>
+        <span class="nav-label">Commercial and Corporate Sales</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../fleet-leasing/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F4C4;</span>
+        <span class="nav-label">Fleet Leasing and Donlen B2B</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../marketing/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F4E3;</span>
+        <span class="nav-label">Marketing and Digital Commerce</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../finance/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F4B5;</span>
+        <span class="nav-label">Finance and Accounting</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../human-resources/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F465;</span>
+        <span class="nav-label">Human Resources and Workforce</span>
+      </a>
+    </div>
+    <div class="nav-domain">
+      <a href="../technology/index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F4BB;</span>
+        <span class="nav-label">Technology and Systems</span>
+      </a>
+    </div>
+    <div class="nav-domain open">
+      <a href="index.html" class="nav-l1">
+        <span class="nav-icon">&#x1F3D7;&#xFE0F;</span>
+        <span class="nav-label">Enterprise Architecture</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group open">
+          <div class="nav-l3-list">
+            <a href="ea-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>EA-01 Car Rental System Landscape</a>
+<a href="ea-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>EA-02 Customer Rental Journey Data Flow</a>
+<a href="ea-03.html" class="nav-l3 nav-l3-active"><span class="nav-dot nav-dot-done"></span>EA-03 Fleet Operations and Vehicle Lifecycle</a>
+<a href="ea-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>EA-04 Revenue Management and Distribution Architecture</a>
+<a href="ea-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>EA-05 Damage Claims and Insurance Integration</a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</aside>
+<div class="wiki-main">
+  <div class="topbar">
+    <button class="topbar-toggle" id="topbarToggle">&#9776;</button>
+    <nav class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="bc-sep">&#8250;</span>
+      <a href="index.html">Enterprise Architecture</a>
+      <span class="bc-sep">&#8250;</span>
+      <span>EA-03</span>
+    </nav>
+  </div>
+  <div class="page-content">
+    <header class="process-header">
+      <div class="pid-badge">EA-03</div>
+      <h1>Fleet Operations and Vehicle Lifecycle</h1>
+      <p class="meta">OEM Order to Activation to Fleet Ops to Maintenance to Remarketing</p>
+    </header>
+    <section class="content-section">
+      <h2 class="section-title">Architecture Diagram</h2>
+      <div class="diagram-wrap">
+        <a href="../assets/img/ea-03.png" data-lightbox="ea-03" data-title="EA-03 - Fleet Operations and Vehicle Lifecycle">
+          <img src="../assets/img/ea-03.png" alt="Fleet Operations and Vehicle Lifecycle" class="process-diagram">
+        </a>
+        <p class="diagram-hint">Click to view full 4K resolution</p>
+      </div>
+    </section>
+    <footer class="page-footer">
+      Hertz Car Rental Process Wiki &middot; Enterprise Architecture &middot; EA-03 &middot; Hertz Global Holdings
+    </footer>
+  </div>
+</div>
+</div>
+<div class="lightbox-overlay" id="lightbox"><img src="" alt="" id="lightboxImg"></div>
+<script src="../assets/js/wiki.js"></script>
 </body>
 </html>
