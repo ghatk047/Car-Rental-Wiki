@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LB-FL-05 - Lease Asset Tracking & Telematics Monitoring | Hertz Car Rental Wiki</title>
+  <link rel="stylesheet" href="../../assets/css/wiki.css">
+</head>
+<body>
+<div class="wiki-layout">
+
+<aside class="wiki-sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <a href="../../index.html" class="sidebar-brand">
+      <span class="brand-icon">🚗</span>
+      <span class="brand-text">Hertz Wiki</span>
+    </a>
+    <button class="sidebar-toggle" id="sidebarToggle" title="Collapse sidebar">&#8249;</button>
+  </div>
+  <div class="sidebar-progress">
+    <div class="sp-bar"><div class="sp-fill" style="width:62%"></div></div>
+    <span class="sp-label">137/220 complete</span>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-domain">
+      <a href="../../rental-operations/index.html" class="nav-l1">
+        <span class="nav-icon">🚗</span>
+        <span class="nav-label">Rental Operations</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../rental-operations/reservations-booking/index.html" class="nav-l2-title">Reservations & Booking</a>
+          <div class="nav-l3-list"><a href="../../rental-operations/reservations-booking/ra-rs-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-01 Online Reservation Creation (Hertz.com / App)</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-02 GDS Reservation Intake & Processing</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-03 OTA Booking Processing (Expedia / Booking.com)</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-04 Phone & Walk-Up Reservation Handling</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-05 Reservation Modification & Amendment</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-06 Reservation Cancellation & No-Show Processing</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-07 Group & Event Booking Management</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-08 Long-Term Rental Reservation Management</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-09.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-09 Corporate Account Booking & Rate Application</a>
+<a href="../../rental-operations/reservations-booking/ra-rs-10.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RS-10 Prepaid & Non-Refundable Rate Management</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../rental-operations/counter-operations/index.html" class="nav-l2-title">Counter Operations & Vehicle Dispatch</a>
+          <div class="nav-l3-list"><a href="../../rental-operations/counter-operations/ra-co-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-01 Customer Check-In & Agreement Creation</a>
+<a href="../../rental-operations/counter-operations/ra-co-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-02 Driver Licence & Identity Verification</a>
+<a href="../../rental-operations/counter-operations/ra-co-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-03 Upsell & Ancillary Product Presentation (CDW/GPS/Seats)</a>
+<a href="../../rental-operations/counter-operations/ra-co-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-04 Vehicle Assignment & Key Dispatch</a>
+<a href="../../rental-operations/counter-operations/ra-co-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-05 Pre-Rental Vehicle Inspection & Damage Capture</a>
+<a href="../../rental-operations/counter-operations/ra-co-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-06 Hertz Gold Plus Express Pickup Process</a>
+<a href="../../rental-operations/counter-operations/ra-co-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-07 Digital Key & App-Based Pickup (Hertz 24/7)</a>
+<a href="../../rental-operations/counter-operations/ra-co-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-08 Overdue & Late Return Management</a>
+<a href="../../rental-operations/counter-operations/ra-co-09.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-09 One-Way Rental Processing & Drop-Off Coordination</a>
+<a href="../../rental-operations/counter-operations/ra-co-10.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-CO-10 Rental Extension & Mid-Rental Modification</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../rental-operations/vehicle-return-turnaround/index.html" class="nav-l2-title">Vehicle Return & Turnaround</a>
+          <div class="nav-l3-list"><a href="../../rental-operations/vehicle-return-turnaround/ra-rt-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-01 Vehicle Return Intake & Check-In</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-02 Return Damage Inspection (UVeye + Getac)</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-03 Fuel Level & Mileage Verification</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-04 Vehicle Condition Grading & Routing Decision</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-05 Vehicle Cleaning & Valet (Dirty to Clean Staging)</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-06 Ready-Line Quality Check & Final Inspection</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-07 Lot Management & Vehicle Positioning</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-08 Turnaround Time Monitoring (Palantir Foundry)</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-09.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-09 Out-of-Service Vehicle Flagging & Routing</a>
+<a href="../../rental-operations/vehicle-return-turnaround/ra-rt-10.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RA-RT-10 After-Hours Return Processing</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../fleet-management/index.html" class="nav-l1">
+        <span class="nav-icon">🚙</span>
+        <span class="nav-label">Fleet Management</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../fleet-management/fleet-acquisition/index.html" class="nav-l2-title">Fleet Acquisition & Ordering</a>
+          <div class="nav-l3-list"><a href="../../fleet-management/fleet-acquisition/fl-fa-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-01 Fleet Plan & Model Mix Determination</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-02 OEM Manufacturer Negotiation & Program Vehicles</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-03 Purchase Order Creation & VIN Assignment</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-04 Vehicle Delivery Scheduling & Receiving</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-05 Fleet Financing & ABS Structuring</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-06 New Vehicle Titling & Registration</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-07 Fleet Prep & Fit-Out (Plates, Stickers, Equipment)</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-08 Vehicle Activation in CARS+ System</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-09.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-09 EV Fleet Acquisition & Charging Infrastructure Planning</a>
+<a href="../../fleet-management/fleet-acquisition/fl-fa-10.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-FA-10 Franchise Fleet Supply & Allocation</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../fleet-management/vehicle-maintenance/index.html" class="nav-l2-title">Vehicle Maintenance & Repair</a>
+          <div class="nav-l3-list"><a href="../../fleet-management/vehicle-maintenance/fl-vm-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-01 Preventive Maintenance Scheduling (Palantir Foundry)</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-02 Unscheduled Repair Order Creation (Getac Field App)</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-03 Tyre Inspection & Replacement Management</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-04 Oil & Fluid Service Management</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-05 Recall & Technical Service Bulletin (TSB) Compliance</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-06 Body Shop & Collision Repair Management</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-07 Fleet Cleaning & Detailing Standards</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-08 Telematics-Driven Predictive Maintenance</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-09.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-09 Vendor & Dealership Service Network Management</a>
+<a href="../../fleet-management/vehicle-maintenance/fl-vm-10.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-VM-10 Maintenance Cost Tracking & Reporting</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../fleet-management/fleet-remarketing/index.html" class="nav-l2-title">Fleet Remarketing & Disposal</a>
+          <div class="nav-l3-list"><a href="../../fleet-management/fleet-remarketing/fl-rm-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-01 De-Fleet Decision & Vehicle Age/Mileage Trigger</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-02 Vehicle Preparation for Remarketing (Reconditioning)</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-03 Retail Sales via Hertz Car Sales (Online + Lot)</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-04 Wholesale Auction Disposition (Manheim / ADESA)</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-05 OEM Repurchase & Programme Vehicle Buy-Back</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-06 Insurance Company Fleet Sales (Total Loss Replacements)</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-07 Remarketing Price Optimisation & Market Intelligence</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-08 Dealer & Fleet Buyer Relationship Management</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-09.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-09 Proceeds Reconciliation & Revenue Booking</a>
+<a href="../../fleet-management/fleet-remarketing/fl-rm-10.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>FL-RM-10 Title Transfer & DMV Processing at Disposal</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../customer-service/index.html" class="nav-l1">
+        <span class="nav-icon">⭐</span>
+        <span class="nav-label">Customer Service & Loyalty</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../customer-service/customer-experience/index.html" class="nav-l2-title">Customer Experience & Complaints</a>
+          <div class="nav-l3-list"><a href="../../customer-service/customer-experience/cs-ex-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-01 Inbound Customer Service Call Handling</a>
+<a href="../../customer-service/customer-experience/cs-ex-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-02 Digital Chat & App Support Management</a>
+<a href="../../customer-service/customer-experience/cs-ex-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-03 Complaint Intake & Case Creation (Salesforce)</a>
+<a href="../../customer-service/customer-experience/cs-ex-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-04 Customer Dispute Resolution & Compensation</a>
+<a href="../../customer-service/customer-experience/cs-ex-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-05 Post-Rental Survey & NPS Management</a>
+<a href="../../customer-service/customer-experience/cs-ex-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-06 Social Media Complaint Monitoring & Response</a>
+<a href="../../customer-service/customer-experience/cs-ex-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-07 Customer Refund & Adjustment Processing</a>
+<a href="../../customer-service/customer-experience/cs-ex-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-EX-08 Escalation to Senior Customer Relations</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../customer-service/loyalty-gold-plus/index.html" class="nav-l2-title">Loyalty & Gold Plus Rewards</a>
+          <div class="nav-l3-list"><a href="../../customer-service/loyalty-gold-plus/cs-ly-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-01 Gold Plus Rewards Enrolment & Account Creation</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-02 Rental Points Accrual & Posting</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-03 Rewards Redemption & Free Day Processing</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-04 Elite Status Tier Management (Gold / Platinum / Presidents Circle)</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-05 Loyalty Programme Dispute & Points Correction</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-06 Partner Points (Airline Miles, Hotel Points) Processing</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-07 Targeted Loyalty Offers & Personalisation</a>
+<a href="../../customer-service/loyalty-gold-plus/cs-ly-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-LY-08 Corporate Loyalty Programme Administration</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../customer-service/digital-app-journey/index.html" class="nav-l2-title">Digital & App Customer Journey</a>
+          <div class="nav-l3-list"><a href="../../customer-service/digital-app-journey/cs-dp-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-01 Hertz App Onboarding & Profile Setup</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-02 Mobile Check-In & Digital Key Activation</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-03 In-App Reservation Modification</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-04 App-Based Vehicle Unlock & Start (Hertz 24/7)</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-05 Real-Time Vehicle Location & Return Navigation</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-06 In-App Damage Reporting</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-07 Digital Receipt & Invoice Delivery</a>
+<a href="../../customer-service/digital-app-journey/cs-dp-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CS-DP-08 Push Notification & Communication Management</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../revenue-management/index.html" class="nav-l1">
+        <span class="nav-icon">💰</span>
+        <span class="nav-label">Revenue Management & Pricing</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../revenue-management/yield-rate-management/index.html" class="nav-l2-title">Yield & Rate Management</a>
+          <div class="nav-l3-list"><a href="../../revenue-management/yield-rate-management/rm-ym-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-01 Demand Forecasting & Booking Curve Analysis</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-02 Rate Strategy Setting by Location & Segment</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-03 Length-of-Rental & Day-of-Week Optimisation</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-04 OTA Rate Parity Management & Monitoring</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-05 Dynamic Pricing Algorithm Calibration (Palantir)</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-06 Competitive Rate Intelligence (OTA Scrapers)</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-07 Revenue Performance Review (RevPAC / Utilisation)</a>
+<a href="../../revenue-management/yield-rate-management/rm-ym-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-YM-08 Ancillary Pricing (CDW / GPS / Child Seats)</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../revenue-management/channel-distribution/index.html" class="nav-l2-title">Channel & Distribution Management</a>
+          <div class="nav-l3-list"><a href="../../revenue-management/channel-distribution/rm-ch-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-01 GDS Rate Loading & Maintenance (Amadeus/Sabre/Travelport)</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-02 OTA Inventory & Rate API Management</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-03 Corporate Rate Programme Loading (LNR/BCD)</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-04 Metasearch & Google Ads Bidding (CPC)</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-05 Hertz.com Direct Channel Optimisation</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-06 Franchise Rate Alignment & Compliance</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-07 Promotional Campaign Rate Management</a>
+<a href="../../revenue-management/channel-distribution/rm-ch-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>RM-CH-08 Channel Performance Analytics & Mix Optimisation</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../damage-claims/index.html" class="nav-l1">
+        <span class="nav-icon">🔧</span>
+        <span class="nav-label">Damage, Claims & Risk</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../damage-claims/damage-assessment/index.html" class="nav-l2-title">Damage Assessment & Recovery</a>
+          <div class="nav-l3-list"><a href="../../damage-claims/damage-assessment/dm-dc-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-01 Return Damage Documentation (UVeye + Getac Photo)</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-02 Damage Claim Initiation & Customer Notification</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-03 Damage Estimate Creation (Mitchell/CCC Estimating)</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-04 Customer Liability Determination (CDW vs Personal Insurance)</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-05 Claim Dispute Management & Evidence Review</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-06 Repair Authorisation & Body Shop Routing</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-07 Damage Recovery Billing & Collection</a>
+<a href="../../damage-claims/damage-assessment/dm-dc-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-DC-08 Fraudulent Damage Claim Detection & Investigation</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../damage-claims/insurance-subrogation/index.html" class="nav-l2-title">Insurance & Subrogation</a>
+          <div class="nav-l3-list"><a href="../../damage-claims/insurance-subrogation/dm-in-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-01 Third-Party Insurance Claim Filing</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-02 Subrogation Case Management (Verisk/Mitchell)</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-03 Replacement Rental Coordination (Insurance Channel)</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-04 Loss Damage Waiver (LDW) Claims Processing</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-05 Total Loss Vehicle Declaration & Settlement</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-06 Personal Accident Insurance (PAI) Claims</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-07 Supplemental Liability Insurance (SLI) Management</a>
+<a href="../../damage-claims/insurance-subrogation/dm-in-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>DM-IN-08 Insurance Partner Performance & Contract Management</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../commercial-sales/index.html" class="nav-l1">
+        <span class="nav-icon">🤝</span>
+        <span class="nav-label">Commercial & Corporate Sales</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../commercial-sales/corporate-accounts/index.html" class="nav-l2-title">Corporate Account Management</a>
+          <div class="nav-l3-list"><a href="../../commercial-sales/corporate-accounts/co-ca-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-01 Corporate RFP & Bid Response Management</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-02 Corporate Rate Negotiation & Contract Execution</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-03 Account Implementation & System Setup (Salesforce)</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-04 Corporate Travel Manager Relationship Management</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-05 Usage Reporting & Invoice Consolidation</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-06 Corporate Programme Performance Review</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-07 Account Renewal & Rate Renegotiation</a>
+<a href="../../commercial-sales/corporate-accounts/co-ca-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-CA-08 Travel Management Company (TMC) Relations</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../commercial-sales/partnerships-channels/index.html" class="nav-l2-title">Partnerships & Channels</a>
+          <div class="nav-l3-list"><a href="../../commercial-sales/partnerships-channels/co-pr-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-01 Airline & Hotel Loyalty Partnership Management</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-02 Travel Agency Commission & Override Programme</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-03 Franchise Agreement Management & Performance</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-04 Dealer & Insurance Company Fleet Partnerships</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-05 Rideshare & TNC Partnership (Uber/Lyft Fleet Supply)</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-06.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-06 Government & Municipal Account Management</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-07.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-07 Military & Federal Rate Programme Administration</a>
+<a href="../../commercial-sales/partnerships-channels/co-pr-08.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>CO-PR-08 Affinity Group & Association Discount Management</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain open">
+      <a href="../../fleet-leasing/index.html" class="nav-l1">
+        <span class="nav-icon">📄</span>
+        <span class="nav-label">Fleet Leasing & Donlen B2B</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group open">
+          <a href="../../fleet-leasing/fleet-leasing-operations/index.html" class="nav-l2-title">Fleet Leasing Operations</a>
+          <div class="nav-l3-list"><a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-01.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>LB-FL-01 Fleet Leasing Proposal & Needs Analysis</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-02.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>LB-FL-02 Lease Structure & Finance Agreement Design</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-03.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>LB-FL-03 Vehicle Specification & Order Management</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-04.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>LB-FL-04 Vehicle Delivery & Driver Assignment</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-05.html" class="nav-l3"><span class="nav-dot nav-dot-done"></span>LB-FL-05 Lease Asset Tracking & Telematics Monitoring</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FL-06 Lease Amendment & Early Termination Management</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FL-07 Lease Renewal & Replacement Cycling</a>
+<a href="../../fleet-leasing/fleet-leasing-operations/lb-fl-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FL-08 End-of-Lease Vehicle Return & Disposition</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../fleet-leasing/fleet-management-services/index.html" class="nav-l2-title">Fleet Management Services (Donlen)</a>
+          <div class="nav-l3-list"><a href="../../fleet-leasing/fleet-management-services/lb-fm-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-01 Fleet Policy Development & Compliance Monitoring</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-02 Fuel Card Issuance & Expense Management (WEX/Comdata)</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-03 Driver Safety Programme & Telematics Reporting</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-04 Accident Management & Repair Coordination</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-05 Fleet Maintenance Programme (PM Scheduling)</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-06 Fleet Cost Analysis & TCO Reporting</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-07 Driver App & Self-Service Portal Management</a>
+<a href="../../fleet-leasing/fleet-management-services/lb-fm-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>LB-FM-08 Fleet Consulting & Benchmarking Reports</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../marketing/index.html" class="nav-l1">
+        <span class="nav-icon">📣</span>
+        <span class="nav-label">Marketing & Digital Commerce</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../marketing/digital-marketing/index.html" class="nav-l2-title">Digital Marketing & E-Commerce</a>
+          <div class="nav-l3-list"><a href="../../marketing/digital-marketing/mk-dm-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-01 Website SEO & SEM Campaign Management</a>
+<a href="../../marketing/digital-marketing/mk-dm-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-02 Paid Social & Display Advertising</a>
+<a href="../../marketing/digital-marketing/mk-dm-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-03 Email Marketing & Lifecycle Campaigns (Salesforce Marketing Cloud)</a>
+<a href="../../marketing/digital-marketing/mk-dm-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-04 Affiliate & Metasearch Programme Management</a>
+<a href="../../marketing/digital-marketing/mk-dm-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-05 App Store Optimisation & Mobile Acquisition</a>
+<a href="../../marketing/digital-marketing/mk-dm-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-06 Personalisation & Dynamic Content Management</a>
+<a href="../../marketing/digital-marketing/mk-dm-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-07 Digital Analytics & Conversion Optimisation</a>
+<a href="../../marketing/digital-marketing/mk-dm-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-DM-08 Brand Campaign Planning & Creative Production</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../marketing/brand-pr/index.html" class="nav-l2-title">Brand, PR & Partnerships Marketing</a>
+          <div class="nav-l3-list"><a href="../../marketing/brand-pr/mk-br-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-01 Brand Standards Management (Hertz / Dollar / Thrifty)</a>
+<a href="../../marketing/brand-pr/mk-br-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-02 PR & Media Relations Management</a>
+<a href="../../marketing/brand-pr/mk-br-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-03 Sponsorship & Event Marketing</a>
+<a href="../../marketing/brand-pr/mk-br-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-04 Influencer & Content Partnership Management</a>
+<a href="../../marketing/brand-pr/mk-br-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-05 Franchise Brand Compliance & Co-Op Marketing</a>
+<a href="../../marketing/brand-pr/mk-br-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-06 Customer Research & Insights Programme</a>
+<a href="../../marketing/brand-pr/mk-br-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-07 Competitive Intelligence & Market Analysis</a>
+<a href="../../marketing/brand-pr/mk-br-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>MK-BR-08 Crisis Communications Management</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../finance/index.html" class="nav-l1">
+        <span class="nav-icon">💵</span>
+        <span class="nav-label">Finance & Accounting</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../finance/revenue-accounting/index.html" class="nav-l2-title">Revenue Accounting & Receivables</a>
+          <div class="nav-l3-list"><a href="../../finance/revenue-accounting/fn-ar-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-01 Daily Revenue Audit & Reconciliation (CARS+)</a>
+<a href="../../finance/revenue-accounting/fn-ar-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-02 Rental Agreement Billing & Invoice Generation</a>
+<a href="../../finance/revenue-accounting/fn-ar-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-03 Accounts Receivable - Corporate Billing Cycle</a>
+<a href="../../finance/revenue-accounting/fn-ar-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-04 Credit Card Settlement & Chargeback Management</a>
+<a href="../../finance/revenue-accounting/fn-ar-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-05 Foreign Currency & Cross-Border Reconciliation</a>
+<a href="../../finance/revenue-accounting/fn-ar-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-06 Revenue Recognition & Deferred Revenue Accounting (SAP)</a>
+<a href="../../finance/revenue-accounting/fn-ar-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-07 Uncollected Rental Debt - Collections Management</a>
+<a href="../../finance/revenue-accounting/fn-ar-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AR-08 Fleet Disposition Proceeds Accounting</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../finance/accounts-payable/index.html" class="nav-l2-title">Accounts Payable & Procurement</a>
+          <div class="nav-l3-list"><a href="../../finance/accounts-payable/fn-ap-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-01 Purchase Order Approval Workflow (SAP)</a>
+<a href="../../finance/accounts-payable/fn-ap-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-02 Vendor Invoice Processing & 3-Way Match</a>
+<a href="../../finance/accounts-payable/fn-ap-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-03 OEM Vehicle Payment & Financing Settlement</a>
+<a href="../../finance/accounts-payable/fn-ap-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-04 Maintenance & Repair Vendor Payment</a>
+<a href="../../finance/accounts-payable/fn-ap-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-05 Fuel Card Expense Processing (WEX/Comdata)</a>
+<a href="../../finance/accounts-payable/fn-ap-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-06 Franchise Royalty Invoicing & Collection</a>
+<a href="../../finance/accounts-payable/fn-ap-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-07 Insurance Premium Payment Management</a>
+<a href="../../finance/accounts-payable/fn-ap-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-AP-08 Procurement Category Management & Sourcing</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../finance/financial-control/index.html" class="nav-l2-title">Financial Control & Reporting</a>
+          <div class="nav-l3-list"><a href="../../finance/financial-control/fn-fc-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-01 Month-End Close Process (SAP S/4HANA)</a>
+<a href="../../finance/financial-control/fn-fc-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-02 Fleet Depreciation & Asset Accounting</a>
+<a href="../../finance/financial-control/fn-fc-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-03 Budget Preparation & Rolling Forecast</a>
+<a href="../../finance/financial-control/fn-fc-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-04 Management Reporting & KPI Dashboard (Power BI)</a>
+<a href="../../finance/financial-control/fn-fc-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-05 Tax Compliance & Filing (Federal/State/VAT)</a>
+<a href="../../finance/financial-control/fn-fc-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-06 Internal Audit & Controls Testing</a>
+<a href="../../finance/financial-control/fn-fc-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-07 Treasury & Cash Flow Management</a>
+<a href="../../finance/financial-control/fn-fc-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>FN-FC-08 External Financial Reporting & Investor Relations</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../human-resources/index.html" class="nav-l1">
+        <span class="nav-icon">👥</span>
+        <span class="nav-label">Human Resources & Workforce</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../human-resources/workforce-management/index.html" class="nav-l2-title">Workforce Management</a>
+          <div class="nav-l3-list"><a href="../../human-resources/workforce-management/hr-wf-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-01 Location Staffing Model & Headcount Planning</a>
+<a href="../../human-resources/workforce-management/hr-wf-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-02 Predictive Workforce Allocation (Palantir Foundry AIP)</a>
+<a href="../../human-resources/workforce-management/hr-wf-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-03 Shift Scheduling & Overtime Management</a>
+<a href="../../human-resources/workforce-management/hr-wf-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-04 Payroll Processing & Compliance (Workday)</a>
+<a href="../../human-resources/workforce-management/hr-wf-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-05 Performance Management & Review Cycle</a>
+<a href="../../human-resources/workforce-management/hr-wf-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-06 Employee Onboarding & Brand Training</a>
+<a href="../../human-resources/workforce-management/hr-wf-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-07 Labour Relations & Union Agreement Compliance</a>
+<a href="../../human-resources/workforce-management/hr-wf-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-WF-08 Disciplinary & Grievance Management</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../human-resources/talent-development/index.html" class="nav-l2-title">Talent Acquisition & Development</a>
+          <div class="nav-l3-list"><a href="../../human-resources/talent-development/hr-ta-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-01 Recruitment & Sourcing Strategy</a>
+<a href="../../human-resources/talent-development/hr-ta-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-02 Interview, Offer & Background Check Process</a>
+<a href="../../human-resources/talent-development/hr-ta-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-03 New Hire Orientation & CARS+ System Training</a>
+<a href="../../human-resources/talent-development/hr-ta-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-04 Customer Service Excellence Training</a>
+<a href="../../human-resources/talent-development/hr-ta-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-05 Manager & Leadership Development Programme</a>
+<a href="../../human-resources/talent-development/hr-ta-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-06 Safety & Compliance Training Delivery</a>
+<a href="../../human-resources/talent-development/hr-ta-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-07 Career Pathing & Succession Planning</a>
+<a href="../../human-resources/talent-development/hr-ta-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>HR-TA-08 Employee Retention & Engagement Programme</a>
+</div>
+        </div></div>
+    </div>
+    <div class="nav-domain">
+      <a href="../../technology/index.html" class="nav-l1">
+        <span class="nav-icon">💻</span>
+        <span class="nav-label">Technology & Systems</span>
+      </a>
+      <div class="nav-l2-section">
+        <div class="nav-l2-group">
+          <a href="../../technology/it-operations/index.html" class="nav-l2-title">IT Operations & Infrastructure</a>
+          <div class="nav-l3-list"><a href="../../technology/it-operations/it-op-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-01 CARS+ System Administration & Maintenance</a>
+<a href="../../technology/it-operations/it-op-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-02 Palantir Foundry Platform Management</a>
+<a href="../../technology/it-operations/it-op-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-03 Network & Connectivity Management (11,000 locations)</a>
+<a href="../../technology/it-operations/it-op-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-04 Cybersecurity Monitoring & Incident Response (Palo Alto)</a>
+<a href="../../technology/it-operations/it-op-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-05 PCI DSS Compliance & Payment Security</a>
+<a href="../../technology/it-operations/it-op-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-06 Data Backup & Disaster Recovery</a>
+<a href="../../technology/it-operations/it-op-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-07 IT Service Desk & Helpdesk Operations</a>
+<a href="../../technology/it-operations/it-op-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-OP-08 Software Licence & Vendor Management</a>
+</div>
+        </div>
+        <div class="nav-l2-group">
+          <a href="../../technology/digital-transformation/index.html" class="nav-l2-title">Digital Transformation & Integration</a>
+          <div class="nav-l3-list"><a href="../../technology/digital-transformation/it-dt-01.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-01 API Gateway & Third-Party System Integration</a>
+<a href="../../technology/digital-transformation/it-dt-02.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-02 GDS Connectivity Management (Amadeus/Sabre/Travelport)</a>
+<a href="../../technology/digital-transformation/it-dt-03.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-03 Telematics Data Integration (Donlen GPS)</a>
+<a href="../../technology/digital-transformation/it-dt-04.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-04 UVeye AI Inspection System Management</a>
+<a href="../../technology/digital-transformation/it-dt-05.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-05 Hertz App Feature Development & Release</a>
+<a href="../../technology/digital-transformation/it-dt-06.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-06 Data Warehouse & Analytics Platform (Power BI/Palantir)</a>
+<a href="../../technology/digital-transformation/it-dt-07.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-07 EV Charging Network Integration (BP Pulse)</a>
+<a href="../../technology/digital-transformation/it-dt-08.html" class="nav-l3"><span class="nav-dot nav-dot-todo"></span>IT-DT-08 Robotic Process Automation (RPA) Programme (Power Platform)</a>
+</div>
+        </div></div>
+    </div>
+  </nav>
+</aside>
+
+<div class="wiki-main">
+  <div class="topbar">
+    <button class="topbar-toggle" id="topbarToggle">&#9776;</button>
+    <nav class="breadcrumb">
+      <a href="../../index.html">Home</a>
+      <span class="bc-sep">&#8250;</span>
+      <a href="../../fleet-leasing/index.html">📄 Fleet Leasing & Donlen B2B</a>
+      <span class="bc-sep">&#8250;</span>
+      <a href="../../fleet-leasing/fleet-leasing-operations/index.html">Fleet Leasing Operations</a>
+      <span class="bc-sep">&#8250;</span>
+      <span>LB-FL-05</span>
+    </nav>
+  </div>
+
+  <div class="page-content">
+
+    <header class="process-header">
+      <div class="pid-badge">LB-FL-05</div>
+      <h1>Lease Asset Tracking & Telematics Monitoring</h1>
+      <p class="meta">Fleet Leasing & Donlen B2B &rsaquo; Fleet Leasing Operations</p>
+      <div class="systems-row"><span class="sys-tag cars-plus">CARS+</span> <span class="sys-tag donlen">Donlen telematics</span> <span class="sys-tag powerbi">Power BI</span></div>
+    </header>
+
+    <div class="desc-card">
+      <p class="desc-text">This process documents the tracking and monitoring of leased assets using telematics technology at a Hertz corporate location. It ensures that fleet managers have real-time visibility into vehicle usage and maintenance needs.</p>
+      <div class="trigger-outcome">
+        <div class="to-box"><span class="to-label">Trigger</span><span class="to-val">Lease agreement signing or vehicle delivery to a customer</span></div>
+        <div class="to-box"><span class="to-label">Outcome</span><span class="to-val">Successful completion produces accurate and up-to-date asset tracking data, enabling informed decision-making for fleet management.</span></div>
+      </div>
+    </div>
+
+    <section class="content-section">
+      <h2 class="section-title">Process Flow Diagram</h2>
+      <div class="diagram-wrap">
+        <a href="../../assets/img/lb-fl-05.png" data-lightbox="lb-fl-05" data-title="LB-FL-05 - Lease Asset Tracking & Telematics Monitoring">
+          <img src="../../assets/img/lb-fl-05.png" alt="LB-FL-05 Process Flow" class="process-diagram">
+        </a>
+        <p class="diagram-hint">Click to enlarge</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2 class="section-title">Swim Lanes - Role Assignments</h2>
+      <div class="swim-lanes"><div class="swim-lane" style="border-left:4px solid #3b82f6"><strong>Fleet Manager</strong><span class="swim-steps">1.1, 1.2, 2.2, 3.1, 3.2, 3.4</span></div><div class="swim-lane" style="border-left:4px solid #60a5fa"><strong>Vehicle Service Agent</strong><span class="swim-steps">2.1, 2.3</span></div><div class="swim-lane" style="border-left:4px solid #81e6d9"><strong>Revenue Analyst</strong><span class="swim-steps">3.3</span></div></div>
+    </section>
+
+    <section class="content-section">
+      <h2 class="section-title">L4 Process Steps</h2>
+      <div class="table-scroll">
+        <table class="l4-table">
+          <thead>
+            <tr>
+              <th>Step</th><th>Name</th><th>Role</th><th>System</th>
+              <th>Input</th><th>Output</th><th>KPI / Target</th>
+              <th title="Decision Point">DP</th><th title="Exception">EX</th>
+              <th>Pain Point / Risk</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td class="step-num">1.1</td>
+          <td>Initiate Lease Agreement</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag cars-plus">CARS+</span></td>
+          <td>Lease agreement details</td>
+          <td>Lease record in CARS+</td>
+          <td class="kpi-cell">Turnaround under 45 min</td>
+          <td class="center"></td>
+          <td class="center"></td>
+          <td class="pain-cell">Delays in lease agreement processing</td>
+        </tr>
+        <tr>
+          <td class="step-num">1.2</td>
+          <td>Assign Vehicle to Lease</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag cars-plus">CARS+</span></td>
+          <td>Lease record and vehicle details</td>
+          <td>Vehicle assigned to lease in CARS+</td>
+          <td class="kpi-cell">Turnaround under 45 min</td>
+          <td class="center"></td>
+          <td class="center"></td>
+          <td class="pain-cell">Misassignment of vehicles</td>
+        </tr>
+        <tr>
+          <td class="step-num">2.1</td>
+          <td>Activate Telematics Device</td>
+          <td class="role-cell">Vehicle Service Agent</td>
+          <td><span class="sys-tag donlen">Donlen telematics</span></td>
+          <td>Vehicle details and telematics device</td>
+          <td>Activated telematics device</td>
+          <td class="kpi-cell">Activation within 24 hours</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Device activation delays</td>
+        </tr>
+        <tr>
+          <td class="step-num">2.2</td>
+          <td>Monitor Vehicle Usage</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag donlen">Donlen telematics</span></td>
+          <td>Real-time vehicle data</td>
+          <td>Usage report</td>
+          <td class="kpi-cell">Utilisation above 82 percent</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Inaccurate usage data</td>
+        </tr>
+        <tr>
+          <td class="step-num">2.3</td>
+          <td>Generate Maintenance Alerts</td>
+          <td class="role-cell">Vehicle Service Agent</td>
+          <td><span class="sys-tag donlen">Donlen telematics</span></td>
+          <td>Telematics data</td>
+          <td>Maintenance alert notifications</td>
+          <td class="kpi-cell">Alerts within 1 hour of issue detection</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Missed maintenance opportunities</td>
+        </tr>
+        <tr>
+          <td class="step-num">3.1</td>
+          <td>Review Maintenance Alerts</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag donlen">Donlen telematics</span></td>
+          <td>Maintenance alert notifications</td>
+          <td>Maintenance schedule updates</td>
+          <td class="kpi-cell">Turnaround under 45 min</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Overlooked maintenance alerts</td>
+        </tr>
+        <tr>
+          <td class="step-num">3.2</td>
+          <td>Update Lease Record</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag cars-plus">CARS+</span></td>
+          <td>Maintenance schedule updates</td>
+          <td>Updated lease record in CARS+</td>
+          <td class="kpi-cell">Turnaround under 45 min</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Inaccurate lease record updates</td>
+        </tr>
+        <tr>
+          <td class="step-num">3.3</td>
+          <td>Report Asset Utilization</td>
+          <td class="role-cell">Revenue Analyst</td>
+          <td><span class="sys-tag powerbi">Power BI</span></td>
+          <td>Telematics data and lease records</td>
+          <td>Asset utilization report</td>
+          <td class="kpi-cell">Utilisation above 82 percent</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Inaccurate utilization reporting</td>
+        </tr>
+        <tr>
+          <td class="step-num">3.4</td>
+          <td>Review and Adjust Fleet Strategy</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag powerbi">Power BI</span></td>
+          <td>Asset utilization report</td>
+          <td>Fleet strategy adjustments</td>
+          <td class="kpi-cell">Turnaround under 45 min</td>
+          <td class="center">&#10003;</td>
+          <td class="center"></td>
+          <td class="pain-cell">Ineffective fleet management</td>
+        </tr>
+        <tr>
+          <td class="step-num">3.5</td>
+          <td>Close Lease Agreement</td>
+          <td class="role-cell">Fleet Manager</td>
+          <td><span class="sys-tag cars-plus">CARS+</span></td>
+          <td>Lease record and vehicle return details</td>
+          <td>Closed lease agreement in CARS+</td>
+          <td class="kpi-cell">Turnaround under 45 min</td>
+          <td class="center"></td>
+          <td class="center">&#9889;</td>
+          <td class="pain-cell">Delays in closing lease agreements</td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="kpi-risk-grid">
+      <section class="content-section kpi-section">
+        <h2 class="section-title">KPIs &amp; Targets</h2>
+        <ul class="kpi-list"><li>Turnaround under 45 min</li><li>Utilisation above 82 percent</li><li>Activation within 24 hours</li><li>Alerts within 1 hour of issue detection</li></ul>
+      </section>
+      <section class="content-section risk-section">
+        <h2 class="section-title">Risks &amp; Pain Points</h2>
+        <ul class="risk-list"><li>Delays in lease agreement processing</li><li>Misassignment of vehicles</li><li>Device activation delays</li><li>Inaccurate usage data</li><li>Missed maintenance opportunities</li><li>Overlooked maintenance alerts</li><li>Inaccurate lease record updates</li><li>Inaccurate utilization reporting</li><li>Ineffective fleet management</li><li>Delays in closing lease agreements</li></ul>
+      </section>
+    </div>
+
+    <footer class="page-footer">
+      Hertz Car Rental Process Wiki &middot; LB-FL-05 &middot; 2026-03-26 &middot; Hertz Global Holdings (NASDAQ: HTZ)
+    </footer>
+
+  </div><!-- /page-content -->
+</div><!-- /wiki-main -->
+</div><!-- /wiki-layout -->
+
+<div class="lightbox-overlay" id="lightbox">
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<script src="../../assets/js/wiki.js"></script>
+</body>
+</html>
