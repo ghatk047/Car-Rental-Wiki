@@ -453,7 +453,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ── Topbar search box ── */
 .topbar-search {
-  margin-left: auto;
+  flex-shrink: 0;
   background: rgba(255,255,255,.12);
   border: 1px solid rgba(255,255,255,.2);
   border-radius: 6px;
@@ -462,12 +462,12 @@ a { color: inherit; text-decoration: none; }
   font-family: inherit;
   outline: none;
   padding: 5px 10px;
-  width: 200px;
-  transition: all .15s;
+  width: 180px;
+  max-width: 180px;
+  transition: border-color .15s, width .15s, background .15s;
 }
 .topbar-search:focus {
   border-color: #e87722;
-  width: 240px;
   background: rgba(255,255,255,.18);
 }
 .topbar-search::placeholder { color: rgba(255,255,255,.4); }
