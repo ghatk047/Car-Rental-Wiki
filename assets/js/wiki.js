@@ -252,33 +252,16 @@
       return getSiteRoot() + 'search.html?q=' + encodeURIComponent(q.trim());
     }
 
-    // Inject search box into topbar if not already present
+    // Inject search box into topbar if not already present (no inline styles - CSS handles appearance)
     var topbar = document.querySelector('.topbar');
     var existing = document.getElementById('searchBox');
     if (topbar && !existing) {
       var inp = document.createElement('input');
       inp.type = 'text';
       inp.id = 'searchBox';
+      inp.className = 'topbar-search';
       inp.placeholder = 'Search processes… (/)';
       inp.autocomplete = 'off';
-      inp.style.cssText = [
-        'background:rgba(255,255,255,.12)',
-        'border:1px solid rgba(255,255,255,.2)',
-        'border-radius:6px',
-        'color:#fff',
-        'font-size:12px',
-        'outline:none',
-        'padding:5px 10px',
-        'width:200px',
-        'margin-left:auto',
-        'font-family:inherit',
-        'transition:all .15s',
-        'cursor:text'
-      ].join(';');
-      inp.addEventListener('focus', function(){ inp.style.width='260px'; inp.style.borderColor='#e87722'; });
-      inp.addEventListener('blur',  function(){ inp.style.width='200px'; inp.style.borderColor='rgba(255,255,255,.2)'; });
-      topbar.style.display = 'flex';
-      topbar.style.alignItems = 'center';
       topbar.appendChild(inp);
     }
 
