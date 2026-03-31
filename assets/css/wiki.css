@@ -453,41 +453,21 @@ a { color: inherit; text-decoration: none; }
 
 /* ── Topbar search box ── */
 .topbar-search {
-  flex-shrink: 0;
-  background: rgba(255,255,255,.12);
-  border: 1px solid rgba(255,255,255,.2);
-  border-radius: 6px;
-  color: #fff;
-  font-size: 12px;
-  font-family: inherit;
-  outline: none;
-  padding: 5px 10px;
-  width: 180px;
-  max-width: 180px;
-  transition: border-color .15s, width .15s, background .15s;
-}
-.topbar-search:focus {
-  border-color: #e87722;
-  background: rgba(255,255,255,.18);
-}
-.topbar-search::placeholder { color: rgba(255,255,255,.4); }
-
-.topbar-search {
-  background: #f1f5f9;
-  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
   border-radius: 6px;
   color: #1e293b;
-  font-size: 12px;
+  font-size: 13px;
   font-family: inherit;
   outline: none;
-  padding: 5px 10px;
-  width: 180px;
+  padding: 5px 12px;
+  width: 200px;
   flex-shrink: 0;
-  transition: border-color .15s, background .15s;
+  transition: border-color .15s, box-shadow .15s;
 }
 .topbar-search:focus {
   border-color: #e87722;
+  box-shadow: 0 0 0 3px rgba(232,119,34,.15);
   background: #fff;
-  box-shadow: 0 0 0 2px rgba(232,119,34,.15);
 }
 .topbar-search::placeholder { color: #94a3b8; }
