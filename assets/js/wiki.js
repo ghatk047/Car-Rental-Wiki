@@ -235,31 +235,68 @@
     if (scale >= MAX_SCALE * 0.9) { resetView(); }
     else { zoomBy(+ZOOM_STEP * 3, e.clientX, e.clientY); }
     e.preventDefault();
-  
-  /* ── SEARCH — redirect to search.html on Enter ── */
-  const searchBox = document.getElementById('searchBox');
-  if (searchBox) {
-    function getSearchUrl(q) {
-      const logo = document.querySelector('a.topbar-logo, a[class*="logo"]');
-      const base = logo ? logo.getAttribute('href') : '/';
-      const root = base.endsWith('/') ? base : base + '/';
-      return root + 'search.html?q=' + encodeURIComponent(q.trim());
+  });
+
+  /* ── SEARCH — inject box + redirect to search.html on Enter ── */
+  (function() {
+    // Determine site root from current path
+    function getSiteRoot() {
+      // Walk up until we find the repo root (Car-Rental-Wiki)
+      var parts = window.location.pathname.split('/');
+      var repoIdx = parts.indexOf('Car-Rental-Wiki');
+      if (repoIdx >= 0) return parts.slice(0, repoIdx + 1).join('/') + '/';
+      return '/';
     }
-    searchBox.addEventListener('keydown', e => {
+
+    function getSearchUrl(q) {
+      return getSiteRoot() + 'search.html?q=' + encodeURIComponent(q.trim());
+    }
+
+    // Inject search box into topbar if not already present
+    var topbar = document.querySelector('.topbar');
+    var existing = document.getElementById('searchBox');
+    if (topbar && !existing) {
+      var inp = document.createElement('input');
+      inp.type = 'text';
+      inp.id = 'searchBox';
+      inp.placeholder = 'Search processes… (/)';
+      inp.autocomplete = 'off';
+      inp.style.cssText = [
+        'background:rgba(255,255,255,.12)',
+        'border:1px solid rgba(255,255,255,.2)',
+        'border-radius:6px',
+        'color:#fff',
+        'font-size:12px',
+        'outline:none',
+        'padding:5px 10px',
+        'width:200px',
+        'margin-left:auto',
+        'font-family:inherit',
+        'transition:all .15s',
+        'cursor:text'
+      ].join(';');
+      inp.addEventListener('focus', function(){ inp.style.width='260px'; inp.style.borderColor='#e87722'; });
+      inp.addEventListener('blur',  function(){ inp.style.width='200px'; inp.style.borderColor='rgba(255,255,255,.2)'; });
+      topbar.style.display = 'flex';
+      topbar.style.alignItems = 'center';
+      topbar.appendChild(inp);
+    }
+
+    var searchBox = document.getElementById('searchBox');
+    if (!searchBox) return;
+
+    searchBox.addEventListener('keydown', function(e) {
       if (e.key === 'Enter' && searchBox.value.trim()) {
         window.location.href = getSearchUrl(searchBox.value);
       }
+      if (e.key === 'Escape') { searchBox.value = ''; searchBox.blur(); }
     });
-    document.addEventListener('keydown', e => {
+
+    document.addEventListener('keydown', function(e) {
       if (e.key === '/' && document.activeElement !== searchBox) {
         e.preventDefault(); searchBox.focus(); searchBox.select();
       }
-      if (e.key === 'Escape' && document.activeElement === searchBox) {
-        searchBox.value = ''; searchBox.blur();
-      }
     });
-  }
-
-});
+  })();
 
 })();
