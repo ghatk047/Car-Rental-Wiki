@@ -1,4 +1,4 @@
-/* Hertz Car Rental Wiki -- wiki.js */
+/* Alpha Car Rental Wiki -- wiki.js */
 (function () {
   'use strict';
 

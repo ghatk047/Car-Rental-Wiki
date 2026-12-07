@@ -1,10 +1,10 @@
 # Car-Rental-Wiki
 
-A static, browsable **car rental business process wiki**, using **Hertz Global Holdings** (including its Donlen fleet leasing business) as the reference company. It documents 220 processes across 11 domains and 26 process groups, each with a process-flow diagram image, swim-lane roles and a step-by-step table, plus 5 Enterprise Architecture (EA) diagrams. The home page describes it as a "SAP Consulting Reference".
+A static, browsable **car rental business process wiki**, using **Alpha Global Holdings** (including its Alpha Fleet fleet leasing business) as the reference company. It documents 220 processes across 11 domains and 26 process groups, each with a process-flow diagram image, swim-lane roles and a step-by-step table, plus 5 Enterprise Architecture (EA) diagrams. The home page describes it as a "Process Reference".
 
 It is aimed at consultants and analysts who need a structured reference for how a large car rental company operates (reservations, counter, return and turnaround, fleet acquisition/maintenance/remarketing, customer service and loyalty, revenue management, damage and claims, corporate sales, fleet leasing, marketing, finance, HR, technology) and which systems support each step.
 
-> **Note on content.** The processes, steps, KPIs, systems and pain points are illustrative reference material compiled independently. They are not official documentation of Hertz Global Holdings, Donlen, Palantir, Salesforce, SAP or any other named company, and nothing in the repository cites sources for individual statements. Treat them as a starting point to validate.
+> **Note on content.** The processes, steps, KPIs, systems and pain points are illustrative reference material compiled independently. They are not official documentation of Alpha Global Holdings, Alpha Fleet, Palantir, Salesforce, SAP or any other named company, and nothing in the repository cites sources for individual statements. Treat them as a starting point to validate.
 
 ## Live site
 
@@ -25,11 +25,11 @@ IDs are `<L1 code>-<L2 code>-<NN>`, e.g. `RA-RS-01`; file names are lower-case (
 |--------------------|-----------|---------------------------------|
 | Rental Operations (`rental-operations`) | 30 | `reservations-booking` `RA-RS` 10, `counter-operations` `RA-CO` 10, `vehicle-return-turnaround` `RA-RT` 10 |
 | Fleet Management (`fleet-management`) | 30 | `fleet-acquisition` `FL-FA` 10, `vehicle-maintenance` `FL-VM` 10, `fleet-remarketing` `FL-RM` 10 |
-| Customer Service & Loyalty (`customer-service`) | 24 | `customer-experience` `CS-EX`, `loyalty-gold-plus` `CS-LY`, `digital-app-journey` `CS-DP` (8 each) |
+| Customer Service & Loyalty (`customer-service`) | 24 | `customer-experience` `CS-EX`, `loyalty-alpha-plus` `CS-LY`, `digital-app-journey` `CS-DP` (8 each) |
 | Revenue Management & Pricing (`revenue-management`) | 16 | `yield-rate-management` `RM-YM`, `channel-distribution` `RM-CH` |
 | Damage, Claims & Risk (`damage-claims`) | 16 | `damage-assessment` `DM-DC`, `insurance-subrogation` `DM-IN` |
 | Commercial & Corporate Sales (`commercial-sales`) | 16 | `corporate-accounts` `CO-CA`, `partnerships-channels` `CO-PR` |
-| Fleet Leasing & Donlen B2B (`fleet-leasing`) | 16 | `fleet-leasing-operations` `LB-FL`, `fleet-management-services` `LB-FM` |
+| Fleet Leasing & Alpha Fleet B2B (`fleet-leasing`) | 16 | `fleet-leasing-operations` `LB-FL`, `fleet-management-services` `LB-FM` |
 | Marketing & Digital Commerce (`marketing`) | 16 | `digital-marketing` `MK-DM`, `brand-pr` `MK-BR` |
 | Finance & Accounting (`finance`) | 24 | `revenue-accounting` `FN-AR`, `accounts-payable` `FN-AP`, `financial-control` `FN-FC` |
 | Human Resources & Workforce (`human-resources`) | 16 | `workforce-management` `HR-WF`, `talent-development` `HR-TA` |

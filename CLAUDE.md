@@ -1,7 +1,7 @@
 # Car Rental Process Wiki -- CLAUDE.md
 
 ## Project
-Hertz Global Holdings process wiki -- 220 processes, 11 L1 domains, GitHub Pages.
+Alpha Global Holdings process wiki -- 220 processes, 11 L1 domains, GitHub Pages.
 
 ## Hard Constraints
 1. Mermaid: ALWAYS `%%{init}%%` -- NEVER YAML frontmatter
